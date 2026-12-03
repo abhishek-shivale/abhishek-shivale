@@ -18,8 +18,8 @@ Into books, web-novels, trading, and ranting about philosophy when the code does
 
 ## WHAT I AM WORKING ON NOW?
 
-**PG-CDC** — https://github.com/abhishek-shivale/pg-cdc                                        
-PostresSQL CDC(Change Data Capture) Production-grade learning project.
+**Shadow** — https://github.com/abhishek-shivale/shadow                                  
+A production-grade distributed KV store in Rust with Raft consensus. 
 
 ---
 
@@ -44,6 +44,9 @@ Vault that based on time
 
 ## Some Recent Works
 
+PG-CDC — https://github.com/abhishek-shivale/pg-cdc
+PostresSQL CDC(Change Data Capture) Production-grade learning project.
+
 **TimeFlow** — https://github.com/abhishek-shivale/TimeFlow  
 A minimalist, responsive stopwatch built with Rust and Dioxus 0.7 IOS application.
 
@@ -66,8 +69,7 @@ Next.js starter template for building scalable web apps fast.
 
 ## Actively Contributing
 
-**ChronoGrapher** - https://github.com/GitBrincie212/ChronoGrapher  
-Powerful, developer-experience centric, blazingly fast and extensible job scheduler and workflow orchestration platform.
+`soon`
 
 ---
 
